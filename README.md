@@ -3,7 +3,7 @@
 نسخهٔ فارسی و دفترچهٔ Google Colab برای پروژهٔ متن‌باز [Fooocus](https://github.com/lllyasviel/Fooocus).
 
 ## شروع سریع
-1. دفترچهٔ [Fooocus فارسی در Colab](fooocus_colab.ipynb) را باز کنید.
+1. دفترچهٔ [Fooocus فارسی در Colab](fooocus_colab.ipynb) را باز کنید یا [مستقیماً در Google Colab اجرا کنید](https://colab.research.google.com/github/Mpmsat/-Fooocus-Persian/blob/main/fooocus_colab.ipynb).
 2. در Colab روی **Open in Colab** بزنید.
 3. از منوی **Runtime → Change runtime type** در صورت امکان GPU را انتخاب کنید.
 4. در منوی فارسی دفترچه، تنظیمات را انتخاب و روی **شروع Fooocus** کلیک کنید.
