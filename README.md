@@ -2,28 +2,31 @@
 
 نسخهٔ فارسی و دفترچهٔ Google Colab برای پروژهٔ متن‌باز [Fooocus](https://github.com/lllyasviel/Fooocus).
 
-## وضعیت پروژه
-- سورس کامل upstream در مسیر [Fooocus/](Fooocus/) منتقل شده است.
-- انتقال اولیه از مخزن رسمی با موفقیت انجام شد.
-- گردش‌کار GitHub Actions برای همگام‌سازی هفتگی سورس فعال است.
-- فایل ترجمهٔ فارسی رابط کاربری مرحلهٔ بعدی توسعه است.
-
 ## شروع سریع
-دفترچهٔ Colab فارسی: [fooocus_colab.ipynb](fooocus_colab.ipynb)
+1. دفترچهٔ [Fooocus فارسی در Colab](fooocus_colab.ipynb) را باز کنید.
+2. در Colab روی **Open in Colab** بزنید.
+3. از منوی **Runtime → Change runtime type** در صورت امکان GPU را انتخاب کنید.
+4. در منوی فارسی دفترچه، تنظیمات را انتخاب و روی **شروع Fooocus** کلیک کنید.
+5. منتظر نصب وابستگی‌ها و دریافت مدل‌ها بمانید؛ در پایان لینک Gradio نمایش داده می‌شود.
 
-راهنماها:
-- [اجرای Fooocus در Colab](docs/COLAB-FA.md)
-- [نصب و اجرا](docs/INSTALL-FA.md)
+## راهنماهای فارسی
+- [راهنمای گام‌به‌گام اجرای Colab](docs/COLAB-FA.md)
+- [راهنمای نصب و اجرای محلی](docs/INSTALL-FA.md)
 - [همگام‌سازی سورس رسمی](docs/UPSTREAM-SYNC.md)
 - [مجوز و انتساب](LICENSE-INFO.md)
 
-## منابع رسمی
-- [Fooocus upstream](https://github.com/lllyasviel/Fooocus)
-- [دفترچهٔ رسمی Colab](https://colab.research.google.com/github/lllyasviel/Fooocus/blob/main/fooocus_colab.ipynb)
-- [مستندات انگلیسی](https://github.com/lllyasviel/Fooocus)
+## وضعیت ترجمه
+- سورس کامل Fooocus در پوشهٔ [Fooocus/](Fooocus/) قرار دارد.
+- فایل ترجمهٔ فارسی رابط کاربری در `Fooocus/language/fa.json` قرار گرفته است.
+- اجرای دفترچه با گزینهٔ `--language fa` رابط برنامه را فارسی می‌کند.
+- نام مدل‌ها، شناسه‌های فنی و برخی نام‌های خاص عمداً به شکل اصلی نگه داشته شده‌اند.
 
-## نکات
-- اجرای Colab به حساب Google نیاز دارد.
-- دسترسی GPU به سهمیه و ظرفیت Google Colab بستگی دارد.
-- نشست Colab موقت است؛ فایل‌های مهم را در فضای ذخیره‌سازی شخصی نگه دارید.
-- این مخزن نسخهٔ جامعه‌محور و فارسی است، نه مخزن رسمی سازندگان Fooocus.
+## منابع
+- [مخزن رسمی Fooocus](https://github.com/lllyasviel/Fooocus)
+- [دفترچهٔ رسمی Colab](https://colab.research.google.com/github/lllyasviel/Fooocus/blob/main/fooocus_colab.ipynb)
+
+## نکات مهم
+- اجرای Colab به حساب Google و ظرفیت/سهمیهٔ GPU بستگی دارد.
+- لینک Gradio اشتراکی است؛ آن را عمومی منتشر نکنید.
+- نشست Colab موقت است؛ خروجی‌های مهم را جداگانه ذخیره کنید.
+- این مخزن نسخهٔ جامعه‌محور است و وابسته به تیم رسمی Fooocus نیست.
