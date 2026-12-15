@@ -46,4 +46,6 @@ jobs:
             exit 0
           fi
           git commit -m "Sync official Fooocus source"
+          git fetch origin main
+          git rebase origin/main
           git push
