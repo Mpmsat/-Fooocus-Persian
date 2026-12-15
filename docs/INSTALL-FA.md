@@ -1,22 +1,38 @@
-# راهنمای نصب و اجرای Fooocus
+# راهنمای فارسی نصب و اجرای Fooocus
 
 ## روش پیشنهادی: Google Colab
-برای شروع سریع، دفترچهٔ [Fooocus فارسی](../fooocus_colab.ipynb) را در Google Colab باز کنید و طبق [راهنمای اجرا](COLAB-FA.md) پیش بروید.
+برای اجرای ساده، از [دفترچهٔ فارسی Fooocus](../fooocus_colab.ipynb) استفاده کنید.
 
-## نصب محلی
-مراحل نصب محلی به سیستم‌عامل، کارت گرافیک، درایورها و نسخهٔ پروژه بستگی دارد. برای دستورهای به‌روز، راهنمای رسمی را دنبال کنید:
+1. دفترچه را در Google Colab باز کنید.
+2. از مسیر **Runtime → Change runtime type**، در صورت دسترسی، گزینهٔ GPU را انتخاب کنید.
+3. سلول راه‌اندازی را اجرا کنید تا منوی فارسی ظاهر شود.
+4. گزینهٔ ساخت لینک اشتراک‌گذاری را روشن یا خاموش کنید.
+5. حالت حافظهٔ GPU را انتخاب کنید؛ حالت خودکار برای شروع پیشنهاد می‌شود.
+6. روی **شروع Fooocus** بزنید.
+7. در اجرای اول، نصب کتابخانه‌ها و دانلود مدل‌ها زمان می‌برد.
+8. پس از آماده‌شدن، لینک Gradio در خروجی نمایش داده می‌شود؛ آن را باز کنید.
 
-https://github.com/lllyasviel/Fooocus
+## اجرای محلی
+سورس کامل در پوشهٔ `Fooocus/` این مخزن موجود است. ابتدا مخزن را دریافت کنید:
 
-دریافت سورس رسمی:
 ```bash
-git clone https://github.com/lllyasviel/Fooocus.git
-cd Fooocus
+git clone https://github.com/Mpmsat/-Fooocus-Persian.git
+cd -Fooocus-Persian/Fooocus
+python launch.py --language fa
 ```
 
-سپس بخش Installation در مستندات رسمی را برای سیستم خود دنبال کنید و پیش از نصب، سازگاری سخت‌افزار و فضای دیسک را بررسی کنید.
+برای اجرای محلی، Python، درایورهای سازگار و سخت‌افزار مناسب لازم است. وابستگی‌ها و مدل‌ها در اجرای نخست دریافت می‌شوند. جزئیات و پیش‌نیازهای سخت‌افزاری را در [مستندات رسمی Fooocus](https://github.com/lllyasviel/Fooocus) بررسی کنید.
+
+## تغییر زبان
+برای اجرای رابط فارسی از گزینهٔ زیر استفاده می‌شود:
+
+```bash
+python launch.py --language fa
+```
+
+فایل ترجمه در `Fooocus/language/fa.json` قرار دارد. نام فایل باید با مقدار گزینهٔ `--language` یکسان باشد.
 
 ## پیوندها
 - [راهنمای فارسی Colab](COLAB-FA.md)
+- [دفترچهٔ فارسی](../fooocus_colab.ipynb)
 - [مخزن رسمی Fooocus](https://github.com/lllyasviel/Fooocus)
-- [دفترچهٔ رسمی Colab](https://colab.research.google.com/github/lllyasviel/Fooocus/blob/main/fooocus_colab.ipynb)
