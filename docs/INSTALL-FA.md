@@ -17,7 +17,7 @@
 
 ```bash
 git clone https://github.com/Mpmsat/-Fooocus-Persian.git
-cd -Fooocus-Persian/Fooocus
+cd -- -Fooocus-Persian/Fooocus
 python launch.py --language fa
 ```
 
