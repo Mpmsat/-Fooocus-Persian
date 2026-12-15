@@ -1,0 +1,49 @@
+name: Sync upstream Fooocus source
+
+on:
+  push:
+    paths:
+      - ".github/workflows/sync-upstream.yml"
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-upstream-fooocus
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out Persian repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Clone official Fooocus
+        run: git clone --depth 1 https://github.com/lllyasviel/Fooocus.git /tmp/Fooocus-upstream
+
+      - name: Copy upstream source into Fooocus/
+        run: |
+          mkdir -p Fooocus
+          rsync -a --delete --exclude='.git' /tmp/Fooocus-upstream/ Fooocus/
+          printf 'Upstream repository: https://github.com/lllyasviel/Fooocus\nUpstream branch: main\nUpstream commit: ' > Fooocus/UPSTREAM_SOURCE.txt
+          git -C /tmp/Fooocus-upstream rev-parse HEAD >> Fooocus/UPSTREAM_SOURCE.txt
+          printf 'Synced at (UTC): ' >> Fooocus/UPSTREAM_SOURCE.txt
+          date -u '+%Y-%m-%d %H:%M:%S' >> Fooocus/UPSTREAM_SOURCE.txt
+
+      - name: Commit and push source
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Fooocus/
+          if git diff --cached --quiet; then
+            echo "Upstream source is already up to date."
+            exit 0
+          fi
+          git commit -m "Sync official Fooocus source"
+          git push
