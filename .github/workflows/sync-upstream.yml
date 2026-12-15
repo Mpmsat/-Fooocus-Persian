@@ -30,7 +30,7 @@ jobs:
       - name: Copy upstream source into Fooocus/
         run: |
           mkdir -p Fooocus
-          rsync -a --delete --exclude='.git' /tmp/Fooocus-upstream/ Fooocus/
+          rsync -a --delete --exclude='.git' --exclude='language/fa.json' /tmp/Fooocus-upstream/ Fooocus/
           printf 'Upstream repository: https://github.com/lllyasviel/Fooocus\nUpstream branch: main\nUpstream commit: ' > Fooocus/UPSTREAM_SOURCE.txt
           git -C /tmp/Fooocus-upstream rev-parse HEAD >> Fooocus/UPSTREAM_SOURCE.txt
           printf 'Synced at (UTC): ' >> Fooocus/UPSTREAM_SOURCE.txt
